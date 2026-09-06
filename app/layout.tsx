@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "Academic homepage of a Ph.D. student in Intelligent Science and Technology at the Wangxuan Institute of Computer Technology, Peking University.",
   icons: {
-    icon: "/favicon.png",
+    icon: "/favicon.ico",
   },
 };
 
