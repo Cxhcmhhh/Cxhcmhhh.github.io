@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title,
   description:
     "Academic homepage of a Ph.D. student in Intelligent Science and Technology at the Wangxuan Institute of Computer Technology, Peking University.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
