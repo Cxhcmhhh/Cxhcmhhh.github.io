@@ -62,7 +62,7 @@ export const profile = {
   bio: [
     "I am currently a Ph.D. student in Intelligent Science and Technology at the Wangxuan Institute of Computer Technology, Peking University, advised by Dr. Yang Liu. I received my B.S. degree in Computer Science and Technology from Peking University in 2025.",
     "My research interests include generative modeling, multimodal learning, and computer graphics, with a particular focus on multimodal-conditioned human motion generation.",
-    "I am a reader of Dostoevsky and Joyce, and I am also interested in modernist and postmodern literature, like the works of Thomas Pynchon and Don DeLillo.",
+    "I am a reader of Dostoevsky, Joyce, and Faulkner, and I am also interested in modernist and postmodern literature, like the works of Thomas Pynchon and Don DeLillo.",
   ],
   links: [] as ProfileLink[],
   education: [
