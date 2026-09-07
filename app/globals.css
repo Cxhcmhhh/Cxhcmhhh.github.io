@@ -16,7 +16,10 @@
 }
 
 html {
+  /*
   scroll-behavior: smooth;
+  */
+  scroll-behavior: auto;
   scroll-padding-top: 5.5rem;
 }
 
@@ -401,17 +404,19 @@ footer {
   }
 
   nav {
-    /*
+    
     width: 100%;
     gap: 1rem;
     overflow-x: auto;
     padding-bottom: 0.1rem;
-    */
+    
+    /*
     width: 100%;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1rem;
     padding-bottom: 0.1rem;
+    */
   }
 
   main.container {

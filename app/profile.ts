@@ -154,8 +154,6 @@ export const profile = {
     {
       category: "Teaching",
 
-      category: "Teaching",
-
       entries: [
          {
            role: "TA for Introduction to Computer Systems",

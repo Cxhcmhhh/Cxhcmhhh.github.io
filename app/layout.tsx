@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { profile } from "./profile";
+import { SmoothWheelScroll } from "./smooth-wheel-scroll";
 
 const title = profile.isDraft
   ? "Academic Homepage | Peking University Ph.D. Student"
@@ -22,7 +23,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <SmoothWheelScroll />
+        {children}
+      </body>
     </html>
   );
 }

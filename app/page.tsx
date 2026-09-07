@@ -1,11 +1,12 @@
 import { profile, type Publication } from "./profile";
+import { HeaderNavigation } from "./header-navigation";
 
 const navItems = [
   { href: "#about", label: "About" },
   { href: "#education", label: "Education" },
   { href: "#publications", label: "Publications" },
   { href: "#service", label: "Service" },
-];
+] satisfies { href: `#${string}`; label: string }[];
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -46,16 +47,7 @@ export default function Home() {
 
       <header className="site-header">
         <div className="header-inner">
-          <a className="site-name" href="#about">
-            {profile.nameEn}
-          </a>
-          <nav aria-label="Primary navigation">
-            {navItems.map((item) => (
-              <a href={item.href} key={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
+          <HeaderNavigation name={profile.nameEn} items={navItems} />
         </div>
       </header>
 

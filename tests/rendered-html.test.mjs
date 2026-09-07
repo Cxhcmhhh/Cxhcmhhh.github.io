@@ -8,12 +8,14 @@ test("exports a complete academic homepage", async () => {
   const html = await readFile(new URL("dist/client/index.html", root), "utf8");
 
   assert.match(html, /<html[^>]*lang="en"/i);
+  assert.match(html, /href="#education"/);
   assert.match(html, /About Me/);
   assert.match(html, /Education/);
   assert.match(html, /Publications/);
   assert.match(html, /Academic Service/);
   assert.match(html, /id="links-heading">Links/);
-  assert.match(html, /class="link-placeholder"[^>]*>GitHub/);
+  assert.match(html, />GitHub<\/a>/);
+  assert.match(html, /smooth-wheel-scroll-[^"']+\.js/);
   assert.match(html, /Wangxuan Institute of Computer Technology/);
   assert.match(html, /Portrait of Xinhao Cai/);
   assert.match(html, /Music-to-Dance Generation via Atomic Movements/);
