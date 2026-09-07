@@ -13,6 +13,8 @@ test("exports a complete academic homepage", async () => {
   assert.match(html, /Education/);
   assert.match(html, /Publications/);
   assert.match(html, /Academic Service/);
+  assert.match(html, /<em>Introduction to Computer Systems<\/em>/);
+  assert.match(html, /<em>Multimodal Learning<\/em>/);
   assert.match(html, /id="links-heading">Links/);
   assert.match(html, />GitHub<\/a>/);
   assert.match(html, /smooth-wheel-scroll-[^"']+\.js/);

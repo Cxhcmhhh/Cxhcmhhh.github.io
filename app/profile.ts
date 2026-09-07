@@ -37,7 +37,8 @@ export type ServiceGroup = {
   categoryEn: string;
   entries: {
     role: string;
-    organization: string;
+    course?: string;
+    organization?: string;
     years: string;
   }[];
 };
@@ -156,18 +157,22 @@ export const profile = {
 
       entries: [
          {
-           role: "TA for Introduction to Computer Systems",
+           role: "TA for",
+           course: "Introduction to Computer Systems",
            years: "2026 Fall",
          },
          {
-           role: "TA for Multimodal Learning",
+           role: "TA for",
+           course: "Multimodal Learning",
            years: "2026 Fall",
          },{
-           role: "TA for Introduction to Computer Systems",
+           role: "TA for",
+           course: "Introduction to Computer Systems",
            years: "2025 Fall",
          },
          {
-           role: "TA for Introduction to Computer Systems",
+           role: "TA for",
+           course: "Introduction to Computer Systems",
            years: "2024 Fall",
          },
          

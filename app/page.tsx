@@ -191,10 +191,17 @@ export default function Home() {
                   <ul>
                     {group.entries.map((entry) => (
                       <li
-                        key={`${entry.role}-${entry.organization}-${entry.years}`}
+                        key={`${entry.role}-${entry.course}-${entry.organization}-${entry.years}`}
                       >
                         <span>
-                          <strong>{entry.role}</strong>, {entry.organization}
+                          <strong>{entry.role}</strong>
+                          {entry.course && (
+                            <>
+                              {" "}
+                              <em>{entry.course}</em>
+                            </>
+                          )}
+                          {entry.organization && <>, {entry.organization}</>}
                         </span>
                         <span className="period">{entry.years}</span>
                       </li>
