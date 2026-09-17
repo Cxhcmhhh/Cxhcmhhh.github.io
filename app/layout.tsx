@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title,
   description:
     "Academic homepage of a Ph.D. student in Intelligent Science and Technology at the Wangxuan Institute of Computer Technology, Peking University.",
+  verification: {
+    google: "E_ErGdCskjL89BuK_Osv7S0jXsucj9i7238v-z9_S9k",
+  },
   icons: {
     icon: "/favicon.ico",
   },
