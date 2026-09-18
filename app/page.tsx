@@ -18,6 +18,16 @@ function resolveHref(href: string) {
   return `${basePath}${href.startsWith("/") ? href : `/${href}`}`;
 }
 
+function renderAuthors(authors: string) {
+  return authors.split(/(Xinhao Cai)/g).map((part, index) =>
+    part === "Xinhao Cai" ? (
+      <strong key={index}>{part}</strong>
+    ) : (
+      part
+    )
+  );
+}
+
 const publicationGroups = profile.publications.reduce<
   { year: string; items: Publication[] }[]
 >((groups, publication) => {
@@ -144,7 +154,7 @@ export default function Home() {
                       <li key={publication.title}>
                         <p className="publication-title">{publication.title}</p>
                         <p className="publication-authors">
-                          {publication.authors}
+                          {renderAuthors(publication.authors)}
                         </p>
                         <p className="publication-venue">
                           <em>{publication.venue}</em>

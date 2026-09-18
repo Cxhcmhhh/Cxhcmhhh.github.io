@@ -317,7 +317,11 @@ h3 {
   line-height: 1.5;
 }
 
-.publication-authors,
+.publication-authors strong {
+  color: var(--text);
+  font-weight: 650;
+}
+
 .publication-venue {
   margin-bottom: 0.1rem;
   color: var(--muted);
