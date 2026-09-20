@@ -5,7 +5,7 @@ import { SmoothWheelScroll } from "./smooth-wheel-scroll";
 
 const title = profile.isDraft
   ? "Academic Homepage | Peking University Ph.D. Student"
-  : `${profile.nameEn} | Academic Homepage`;
+  : `${profile.nameEn}`;
 
 export const metadata: Metadata = {
   title,
