@@ -91,6 +91,26 @@ export const profile = {
   ] as Education[],
   publications: [
     {
+      year: "2027",
+      title: "From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation",
+      authors:
+        "Xinhao Cai, Minghang Zheng, Xuanlin Ren, Qianqian Tang, Yang Liu",
+      venue: "AAAI Conference on Artificial Intelligence (AAAI)",
+      links: [
+        { label: "Coming Soon"},
+      ],
+    },
+    {
+      year: "2027",
+      title: "Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation",
+      authors:
+        "Xinhao Cai, Minghang Zheng, Xin Jin, Song-Chun Zhu, Yang Liu",
+      venue: "AAAI Conference on Artificial Intelligence (AAAI)",
+      links: [
+        { label: "Coming Soon"},
+      ],
+    },
+    {
       year: "2026",
       title: "Music-to-Dance Generation via Atomic Movements",
       authors:
@@ -183,5 +203,5 @@ export const profile = {
     // Fill in your GitHub profile URL, for example: https://github.com/username
     { label: "GitHub", href: "https://github.com/Cxhcmhhh" },
   ] as ProfileLink[],
-  lastUpdated: "2026.09",
+  lastUpdated: "2026.12",
 };
