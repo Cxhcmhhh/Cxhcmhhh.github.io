@@ -97,6 +97,7 @@ export const profile = {
         "Xinhao Cai, Minghang Zheng, Xuanlin Ren, Qianqian Tang, Yang Liu",
       venue: "AAAI Conference on Artificial Intelligence (AAAI)",
       links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2612.26893" },
         {
           label: "Project Page",
           href: "https://cxhcmhhh.github.io/FromMotionToPerceptionProject/",
@@ -111,6 +112,7 @@ export const profile = {
         "Xinhao Cai, Minghang Zheng, Xin Jin, Song-Chun Zhu, Yang Liu",
       venue: "AAAI Conference on Artificial Intelligence (AAAI)",
       links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2612.26953" },
         {
           label: "Project Page",
           href: "https://cxhcmhhh.github.io/BeyondTheBeatProject/",
