@@ -26,6 +26,8 @@ test("exports a complete academic homepage", async () => {
   assert.match(html, /https:\/\/arxiv\.org\/abs\/2607\.13978/);
   assert.match(html, /https:\/\/cxhcmhhh\.github\.io\/InteractMoveProject\//);
   assert.match(html, /https:\/\/github\.com\/minghangz\/TFVTG/);
+  assert.match(html, /\/bibtex\/motiontoperception\.bib/);
+  assert.match(html, /\/bibtex\/beyondthebeat\.bib/);
   assert.match(html, /\/bibtex\/atomicdance\.bib/);
   assert.match(html, /\/bibtex\/interactmove\.bib/);
   assert.match(html, /\/bibtex\/tfvtg\.bib/);
@@ -35,6 +37,8 @@ test("exports a complete academic homepage", async () => {
 test("ships static assets for GitHub Pages", async () => {
   await access(new URL("dist/client/.nojekyll", root));
   await access(new URL(".github/workflows/deploy.yml", root));
+  await access(new URL("dist/client/bibtex/motiontoperception.bib", root));
+  await access(new URL("dist/client/bibtex/beyondthebeat.bib", root));
   await access(new URL("dist/client/bibtex/atomicdance.bib", root));
   await access(new URL("dist/client/bibtex/interactmove.bib", root));
   await access(new URL("dist/client/bibtex/tfvtg.bib", root));

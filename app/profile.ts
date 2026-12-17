@@ -103,6 +103,7 @@ export const profile = {
           href: "https://cxhcmhhh.github.io/FromMotionToPerceptionProject/",
         },
         { label: "Code", href: "https://github.com/oceanflowlab/MotionToPerception" },
+        { label: "BibTeX", href: "bibtex/motiontoperception.bib" },
       ],
     },
     {
@@ -118,6 +119,7 @@ export const profile = {
           href: "https://cxhcmhhh.github.io/BeyondTheBeatProject/",
         },
         { label: "Code", href: "https://github.com/oceanflowlab/BeyondTheBeat" },
+        { label: "BibTeX", href: "bibtex/beyondthebeat.bib" },
       ],
     },
     {
